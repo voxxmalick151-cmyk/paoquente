@@ -1,0 +1,5 @@
+# Robots.txt — Site Oficial Pão Quente (Caldas Novas - GO)
+User-agent: *
+Allow: /
+
+Sitemap: https://paoquente.com.br/sitemap.xml

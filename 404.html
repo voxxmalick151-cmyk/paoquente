@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página Não Encontrada (404) | Pão Quente</title>
+  <meta name="robots" content="noindex, follow">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#ff8a00">
+
+  <!-- Fonts & Styles -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/variables.css">
+  <link rel="stylesheet" href="assets/css/reset.css">
+  <link rel="stylesheet" href="assets/css/global.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body style="display: flex; flex-direction: column; min-height: 100vh;">
+
+  <!-- HEADER -->
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a href="index.html" class="site-logo" aria-label="Pão Quente — Página Inicial">
+        <img src="assets/images/logo.png" alt="Logo Pão Quente" width="52" height="52">
+        <span class="site-logo-text">PÃO <span>QUENTE</span></span>
+      </a>
+
+      <nav class="nav-menu" aria-label="Navegação Principal">
+        <a href="index.html" class="nav-link">Início</a>
+        <a href="sobre.html" class="nav-link">Sobre</a>
+        <a href="localizacao.html" class="nav-link">Localização</a>
+        <a href="contato.html" class="nav-link">Contato</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://wa.me/5564933171344" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm header-cta-desktop">
+          Visitar a Padaria
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT (404) -->
+  <main class="section section-dark" style="flex: 1; display: flex; align-items: center; justify-content: center; text-align: center;">
+    <div class="flame-glow-bg flame-glow-center animate-flame-pulse"></div>
+    <div class="container" style="position: relative; z-index: 2; max-width: 640px;">
+      
+      <div style="font-size: 5rem; font-weight: 900; font-family: var(--font-family-title); color: var(--color-orange-primary); line-height: 1; margin-bottom: 1rem;">
+        404
+      </div>
+
+      <h1 style="font-size: 2.2rem; margin-bottom: 1rem;">Ops! Esse endereço saiu do forno.</h1>
+      
+      <p style="font-size: 1.1rem; color: var(--text-secondary); margin-bottom: 2rem;">
+        A página que você estava procurando não foi encontrada ou mudou de lugar. Mas não se preocupe, estamos prontos para receber você em Caldas Novas!
+      </p>
+
+      <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+        <a href="index.html" class="btn btn-primary btn-lg">
+          Voltar para a Home
+        </a>
+        <a href="localizacao.html" class="btn btn-secondary btn-lg">
+          Ver Localização
+        </a>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <p>&copy; <span id="copyright-year">2026</span> Pão Quente. Caldas Novas - GO.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

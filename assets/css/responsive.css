@@ -1,0 +1,137 @@
+/* ============================================================
+   PÃO QUENTE — RESPONSIVE MEDIA QUERIES
+   ============================================================ */
+
+/* ------------------------------------------------------------
+   1. LARGE DESKTOP (>= 1280px)
+   ------------------------------------------------------------ */
+@media (min-width: 1280px) {
+  .hero-grid {
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 3rem;
+  }
+}
+
+/* ------------------------------------------------------------
+   2. DESKTOP / LAPTOP (< 1024px)
+   ------------------------------------------------------------ */
+@media (max-width: 1023px) {
+  .grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+}
+
+/* ------------------------------------------------------------
+   3. TABLET & MOBILE (< 768px)
+   ------------------------------------------------------------ */
+@media (max-width: 767px) {
+  .section {
+    padding-top: var(--space-2xl);
+    padding-bottom: var(--space-2xl);
+  }
+
+  .nav-menu,
+  .header-cta-desktop {
+    display: none;
+  }
+
+  .mobile-toggle {
+    display: flex;
+  }
+
+  .grid-2,
+  .grid-3,
+  .grid-4 {
+    grid-template-columns: 1fr;
+    gap: var(--space-lg);
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-content {
+    text-align: center;
+  }
+
+  .hero-ctas {
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero-ctas .btn {
+    width: 100%;
+  }
+
+  .product-footer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .product-footer .btn {
+    width: 100%;
+  }
+
+  .whatsapp-float span {
+    display: none; /* Compact float on mobile */
+  }
+
+  .whatsapp-float {
+    padding: 0.85rem;
+    border-radius: 50%;
+    bottom: 20px;
+    right: 20px;
+  }
+
+  .whatsapp-float-icon {
+    width: 28px;
+    height: 28px;
+  }
+}
+
+/* ------------------------------------------------------------
+   4. SMALL MOBILE (< 480px)
+   ------------------------------------------------------------ */
+@media (max-width: 479px) {
+  .container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1.6rem;
+  }
+
+  .site-logo-text {
+    font-size: 1.15rem;
+  }
+
+  .product-image-container {
+    height: 200px;
+  }
+}
